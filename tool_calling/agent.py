@@ -97,7 +97,7 @@ def run_agent(user_input):
         messages.append(response.candidates[0].content)
         messages.append(
             types.Content(
-                role="tool",
+                role="user",
                 parts=[
                     types.Part(
                         function_response=types.FunctionResponse(
@@ -121,9 +121,9 @@ def run_agent(user_input):
 
     return response.text
 
-print("Test 1")
+print("Test 2")
 
-response1 = run_agent("Explain what machine is in 3 sentences")
+response1 = run_agent("what are the latest news about apple")
 
 print(response1)
 
