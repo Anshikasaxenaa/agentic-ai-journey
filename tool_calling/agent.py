@@ -123,7 +123,7 @@ def run_agent(user_input):
 
 print("Test 2")
 
-response1 = run_agent("what are the latest news about apple")
+response1 = run_agent("gold rate in india")
 
 print(response1)
 
